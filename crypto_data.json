@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "price_usd": "$67,450",
+    "24h_change": "+2.15%",
+    "market_cap": "$1,321,234,567,890"
+  },
+  {
+    "name": "Ethereum",
+    "symbol": "ETH",
+    "price_usd": "$3,245",
+    "24h_change": "+1.32%",
+    "market_cap": "$389,876,543,210"
+  }
+]
