@@ -12,5 +12,12 @@
     "price_usd": "$3,245",
     "24h_change": "+1.32%",
     "market_cap": "$389,876,543,210"
+  },
+  {
+    "name": "Binance",
+    "symbol": "B",
+    "price_usd": "$2,124",
+    "24h_change": "+1.52%",
+    "market_cap": "$452,123,646,34"
   }
 ]
